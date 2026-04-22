@@ -21,7 +21,7 @@ export default function CTAFinal() {
             size="lg"
             className="bg-ink text-primary-foreground hover:bg-ink/90 rounded-full px-8 h-14 text-base"
           >
-            <a href="https://wa.me/0000000000" target="_blank" rel="noreferrer">
+            <a href="https://wa.me/558499095222?text=Olá! Gostaria de agendar uma aula experimental." target="_blank" rel="noreferrer">
               <MessageCircle className="mr-1" /> Falar no WhatsApp
             </a>
           </Button>

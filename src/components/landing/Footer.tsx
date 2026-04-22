@@ -29,7 +29,7 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="w-4 h-4 text-accent shrink-0" />
-                <span>(84) 99909-5222</span>
+                <a href="https://wa.me/558499095222" className="hover:text-accent transition-colors">(84) 99909-5222</a>
               </li>
             </ul>
           </div>

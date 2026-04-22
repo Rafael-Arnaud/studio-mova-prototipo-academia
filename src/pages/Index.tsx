@@ -30,7 +30,7 @@ const Index = () => {
   }, []);
 
   return (
-    <main className="min-h-screen bg-[#0f0f0f] text-foreground selection:bg-accent selection:text-white">
+    <main className="min-h-screen bg-[#0f0f0f] text-foreground selection:bg-accent selection:text-white grain">
       <Navbar />
       <Hero />
       <div className="reveal">

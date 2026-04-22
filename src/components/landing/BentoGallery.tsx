@@ -1,22 +1,22 @@
 const images = [
   {
     src: "https://images.unsplash.com/photo-1593079831268-3381b0db4a77?auto=format&fit=crop&w=800&q=80",
-    alt: "Gym Equipment",
+    alt: "Equipamentos modernos de musculação no Studio MOVA em Pau dos Ferros",
     className: "md:col-span-2 md:row-span-2",
   },
   {
     src: "https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=800&q=80",
-    alt: "Gym Structure",
+    alt: "Arquitetura e iluminação sofisticada do Studio MOVA",
     className: "md:col-span-1 md:row-span-1",
   },
   {
     src: "https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&w=800&q=80",
-    alt: "Gym Weights",
+    alt: "Pesos livres e área de treinamento funcional premium",
     className: "md:col-span-1 md:row-span-2",
   },
   {
     src: "https://images.unsplash.com/photo-1590239068512-6c37158fe9c9?auto=format&fit=crop&w=800&q=80",
-    alt: "Gym Interior",
+    alt: "Interior exclusivo e climatizado para treinos personalizados",
     className: "md:col-span-1 md:row-span-1",
   },
 ];

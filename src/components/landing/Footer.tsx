@@ -37,8 +37,8 @@ export default function Footer() {
           <div className="space-y-6">
             <h4 className="font-bold uppercase tracking-widest text-xs text-accent">Funcionamento</h4>
             <ul className="space-y-2 text-sm text-white/50">
-              <li>Seg - Sex: 05h às 22h</li>
-              <li>Sábado: 08h às 12h</li>
+              <li>Seg - Sex: 05h às 21h</li>
+              <li>Sábado: 07h às 11h</li>
               <li>Domingo: Fechado</li>
             </ul>
           </div>

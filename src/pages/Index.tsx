@@ -5,6 +5,7 @@ import Diferenciais from "@/components/landing/Diferenciais";
 import Sobre from "@/components/landing/Sobre";
 import BentoGallery from "@/components/landing/BentoGallery";
 import Footer from "@/components/landing/Footer";
+import HorarioFuncionamento from "@/components/landing/HorarioFuncionamento";
 import FloatingWA from "@/components/landing/FloatingWA";
 
 const Index = () => {
@@ -40,6 +41,9 @@ const Index = () => {
       </div>
       <div className="reveal">
         <BentoGallery />
+      </div>
+      <div className="reveal">
+        <HorarioFuncionamento />
       </div>
       <Footer />
       <FloatingWA />

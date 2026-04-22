@@ -1,25 +1,48 @@
+import { useEffect } from "react";
 import Navbar from "@/components/landing/Navbar";
 import Hero from "@/components/landing/Hero";
 import Diferenciais from "@/components/landing/Diferenciais";
-import Modalidades from "@/components/landing/Modalidades";
 import Sobre from "@/components/landing/Sobre";
-import Numeros from "@/components/landing/Numeros";
-import Depoimentos from "@/components/landing/Depoimentos";
-import CTAFinal from "@/components/landing/CTAFinal";
+import BentoGallery from "@/components/landing/BentoGallery";
 import Footer from "@/components/landing/Footer";
+import FloatingWA from "@/components/landing/FloatingWA";
 
 const Index = () => {
+  useEffect(() => {
+    const observerOptions = {
+      threshold: 0.1,
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll(".reveal").forEach((el) => {
+      observer.observe(el);
+    });
+
+    return () => observer.disconnect();
+  }, []);
+
   return (
-    <main className="min-h-screen bg-background text-foreground">
+    <main className="min-h-screen bg-[#0f0f0f] text-foreground selection:bg-accent selection:text-white">
       <Navbar />
       <Hero />
-      <Diferenciais />
-      <Modalidades />
-      <Sobre />
-      <Numeros />
-      <Depoimentos />
-      <CTAFinal />
+      <div className="reveal">
+        <Diferenciais />
+      </div>
+      <div className="reveal">
+        <Sobre />
+      </div>
+      <div className="reveal">
+        <BentoGallery />
+      </div>
       <Footer />
+      <FloatingWA />
     </main>
   );
 };

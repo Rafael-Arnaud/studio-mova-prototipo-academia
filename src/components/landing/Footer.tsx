@@ -14,7 +14,7 @@ export default function Footer() {
               Privacidade, metodologia e exclusividade.
             </p>
             <div className="flex gap-4">
-              <a href="https://instagram.com/studiomovapdf" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center hover:bg-accent hover:border-accent transition-all text-white">
+              <a href="https://www.instagram.com/studiomova_pdf/" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center hover:bg-accent hover:border-accent transition-all text-white">
                 <Instagram className="w-5 h-5" />
               </a>
             </div>
@@ -25,7 +25,7 @@ export default function Footer() {
             <ul className="space-y-4 text-sm text-white/50">
               <li className="flex items-start gap-3">
                 <MapPin className="w-4 h-4 text-accent shrink-0" />
-                <span>Rua Pedro de Souza, Pau dos Ferros - RN</span>
+                <span>R. da Independência, 2010, Pau dos Ferros - RN, 59900-000</span>
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="w-4 h-4 text-accent shrink-0" />

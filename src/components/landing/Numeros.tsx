@@ -1,7 +1,7 @@
 import { useCountUp } from "@/hooks/useCountUp";
 
 function Stat({ value, suffix, label, accent }: { value: number; suffix?: string; label: string; accent?: boolean }) {
-  const { ref, value: v } = useCountUp(value);
+  const { ref, value: v } = useCountUp<HTMLParagraphElement>(value);
   return (
     <div className="text-center md:text-left">
       <p

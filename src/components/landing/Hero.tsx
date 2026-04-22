@@ -1,81 +1,68 @@
 import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
+const WA_LINK = "https://wa.me/558499095222?text=Olá! Vim pelo site e gostaria de agendar uma aula experimental no Studio MOVA.";
+
 export default function Hero() {
   return (
-    <section id="home" className="relative pt-16 md:pt-20">
-      <div className="grid lg:grid-cols-2 min-h-[88vh]">
-        {/* Esquerda — preto */}
-        <div className="bg-ink text-primary-foreground flex items-center relative overflow-hidden">
-          <div className="absolute inset-0 grain opacity-60 pointer-events-none" />
-          <div className="relative px-6 md:px-12 lg:px-20 py-20 lg:py-0 max-w-2xl mx-auto lg:mx-0">
-            <p className="text-xs md:text-sm tracking-[0.3em] text-accent font-semibold mb-6 animate-fade-in">
-              STUDIO BOUTIQUE DE TREINAMENTO
-            </p>
-            <h1 className="font-display font-black text-5xl sm:text-6xl lg:text-7xl xl:text-8xl leading-[0.95] tracking-tight text-balance animate-fade-in-up">
-              Movimente sua{" "}
-              <span className="italic font-black text-accent">melhor versão.</span>
-            </h1>
-            <p className="mt-8 text-base md:text-lg text-primary-foreground/70 max-w-lg leading-relaxed animate-fade-in-up [animation-delay:120ms]">
-              Treinamento personalizado, ambiente exclusivo e metodologia eficiente
-              para você alcançar resultados reais — com bem-estar de verdade.
-            </p>
-            <div className="mt-10 flex flex-col sm:flex-row gap-4 animate-fade-in-up [animation-delay:240ms]">
-              <Button
-                asChild
-                size="lg"
-                className="bg-accent text-accent-foreground hover:bg-accent/90 rounded-full px-7 h-12"
-              >
-                <a href="#cta">
-                  Agendar Aula Experimental <ArrowRight className="ml-1" />
-                </a>
-              </Button>
-              <Button
-                asChild
-                size="lg"
-                variant="outline"
-                className="rounded-full px-7 h-12 bg-transparent border-primary-foreground/30 text-primary-foreground hover:bg-primary-foreground hover:text-ink"
-              >
-                <a href="#modalidades">Ver Modalidades</a>
-              </Button>
-            </div>
+    <section id="home" className="relative min-h-screen flex items-center overflow-hidden bg-[#0f0f0f]">
+      {/* Background with overlay */}
+      <div className="absolute inset-0 z-0">
+        <img
+          src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1920&q=80"
+          alt="Luxury Gym Interior"
+          className="w-full h-full object-cover opacity-40 grayscale"
+        />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#0f0f0f] via-[#0f0f0f]/80 to-transparent" />
+      </div>
+
+      <div className="container relative z-10 pt-20">
+        <div className="max-w-3xl">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent/10 border border-accent/20 text-accent text-[10px] font-bold uppercase tracking-[0.2em] mb-6 animate-fade-in">
+            <span className="relative flex h-2 w-2">
+              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent opacity-75"></span>
+              <span className="relative inline-flex rounded-full h-2 w-2 bg-accent"></span>
+            </span>
+            Experiência Boutique em Pau dos Ferros
+          </div>
+          
+          <h1 className="font-display font-black text-5xl md:text-7xl lg:text-8xl leading-[0.9] tracking-tighter text-white mb-6 animate-fade-in-up">
+            O PADRÃO QUE <br />
+            <span className="text-accent italic">VOCÊ MERECE.</span>
+          </h1>
+          
+          <p className="text-lg md:text-xl text-white/60 max-w-xl leading-relaxed mb-10 animate-fade-in-up [animation-delay:200ms]">
+            Ambiente premium, metodologia exclusiva e resultados acima da média. 
+            Viva a experiência <span className="text-white font-bold">Studio MOVA</span>.
+          </p>
+
+          <div className="flex flex-col sm:flex-row gap-4 animate-fade-in-up [animation-delay:400ms]">
+            <Button
+              asChild
+              size="lg"
+              className="bg-accent text-accent-foreground hover:bg-accent/90 rounded-none px-10 h-16 text-sm font-black uppercase tracking-widest shadow-[0_0_30px_rgba(255,165,0,0.2)]"
+            >
+              <a href={WA_LINK} target="_blank" rel="noopener noreferrer">
+                Agendar Aula Experimental <ArrowRight className="ml-2 w-5 h-5" />
+              </a>
+            </Button>
+            <Button
+              asChild
+              size="lg"
+              variant="outline"
+              className="rounded-none px-10 h-16 text-sm font-black uppercase tracking-widest border-white/20 text-white hover:bg-white hover:text-[#0f0f0f] bg-transparent transition-all"
+            >
+              <a href="#diferenciais">Explorar Diferenciais</a>
+            </Button>
           </div>
         </div>
+      </div>
 
-        {/* Direita — imagem */}
-        <div className="relative min-h-[60vh] lg:min-h-full overflow-hidden">
-          <img
-            src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?auto=format&fit=crop&w=1400&q=80"
-            alt="Atleta treinando em studio boutique com iluminação dramática"
-            className="absolute inset-0 w-full h-full object-cover"
-            loading="eager"
-          />
-          <div className="absolute inset-0 bg-gradient-to-tr from-ink/40 via-transparent to-transparent" />
-
-          {/* Selo flutuante */}
-          <div className="absolute bottom-8 left-8 md:bottom-12 md:left-12 bg-background/95 backdrop-blur rounded-2xl p-5 shadow-2xl animate-scale-in [animation-delay:400ms] max-w-[220px]">
-            <div className="flex items-center gap-3">
-              <div className="flex -space-x-2">
-                {[
-                  "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&h=80&fit=crop&q=80",
-                  "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&h=80&fit=crop&q=80",
-                  "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&h=80&fit=crop&q=80",
-                ].map((src, i) => (
-                  <img
-                    key={i}
-                    src={src}
-                    alt=""
-                    className="w-9 h-9 rounded-full border-2 border-background object-cover"
-                  />
-                ))}
-              </div>
-            </div>
-            <p className="mt-3 font-display font-extrabold text-lg leading-tight">
-              +500 alunos <span className="text-accent">ativos</span>
-            </p>
-            <p className="text-xs text-muted-foreground mt-1">treinando agora no Mova</p>
-          </div>
-        </div>
+      {/* Vertical text decoration */}
+      <div className="absolute right-10 bottom-10 hidden lg:block">
+        <p className="text-white/10 text-[120px] font-black leading-none select-none -rotate-90 origin-bottom-right translate-y-[-20%]">
+          MOVA
+        </p>
       </div>
     </section>
   );

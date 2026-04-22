@@ -1,70 +1,55 @@
-import { useReveal } from "@/hooks/useReveal";
-
 export default function Sobre() {
-  const left = useReveal<HTMLDivElement>();
-  const right = useReveal<HTMLDivElement>();
-
   return (
-    <section id="sobre" className="bg-background py-24 md:py-32">
-      <div className="container grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
-        <div ref={left} className="reveal">
-          <p className="text-xs tracking-[0.3em] text-accent font-semibold mb-4">SOBRE O STUDIO</p>
-          <h2 className="font-display font-black text-4xl md:text-5xl lg:text-6xl tracking-tight text-balance mb-6">
-            Mais que uma academia.<br />
-            <span className="italic">Uma comunidade.</span>
-          </h2>
-          <p className="text-muted-foreground text-lg leading-relaxed mb-5">
-            O Studio Mova nasceu para reinventar a forma como você se relaciona com o
-            movimento. Em um ambiente acolhedor, moderno e arquitetonicamente pensado
-            para você render mais, cada detalhe importa.
-          </p>
-          <p className="text-muted-foreground leading-relaxed mb-10">
-            Nossa equipe de especialistas combina ciência, escuta e técnica para
-            entregar uma experiência premium — onde você se sente em casa, mas evolui
-            como atleta.
-          </p>
-
-          <div className="grid grid-cols-3 gap-6 border-t border-border pt-8">
-            <div>
-              <p className="font-display font-black text-3xl md:text-4xl">8+</p>
-              <p className="text-xs text-muted-foreground mt-1 uppercase tracking-wider">Anos de história</p>
+    <section id="sobre" className="py-24 bg-white text-black overflow-hidden">
+      <div className="container">
+        <div className="grid lg:grid-cols-2 gap-16 items-center">
+          <div className="relative">
+            <div className="aspect-[4/5] overflow-hidden">
+              <img 
+                src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&w=1000&q=80" 
+                alt="Studio MOVA Interior" 
+                className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 scale-105 hover:scale-100"
+              />
             </div>
-            <div>
-              <p className="font-display font-black text-3xl md:text-4xl">15+</p>
-              <p className="text-xs text-muted-foreground mt-1 uppercase tracking-wider">Profissionais</p>
-            </div>
-            <div>
-              <p className="font-display font-black text-3xl md:text-4xl text-accent">98%</p>
-              <p className="text-xs text-muted-foreground mt-1 uppercase tracking-wider">Satisfação</p>
+            <div className="absolute -bottom-8 -right-8 bg-accent p-8 hidden md:block shadow-2xl">
+              <p className="text-white font-display font-black text-6xl leading-none">01</p>
+              <p className="text-accent-foreground text-xs font-bold uppercase tracking-widest mt-2">Pau dos Ferros/RN</p>
             </div>
           </div>
-        </div>
-
-        <div ref={right} className="reveal grid grid-cols-6 grid-rows-6 gap-3 h-[480px] md:h-[560px]">
-          <img
-            src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&w=800&q=80"
-            alt="Interior do studio com arquitetura industrial"
-            loading="lazy"
-            className="col-span-4 row-span-4 w-full h-full object-cover rounded-2xl"
-          />
-          <img
-            src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=600&q=80"
-            alt="Aluno treinando com personal"
-            loading="lazy"
-            className="col-span-2 row-span-3 w-full h-full object-cover rounded-2xl"
-          />
-          <img
-            src="https://images.unsplash.com/photo-1593079831268-3381b0db4a77?auto=format&fit=crop&w=600&q=80"
-            alt="Equipamentos modernos"
-            loading="lazy"
-            className="col-span-2 row-span-3 w-full h-full object-cover rounded-2xl"
-          />
-          <img
-            src="https://images.unsplash.com/photo-1591258370814-01609b341790?auto=format&fit=crop&w=800&q=80"
-            alt="Comunidade Mova"
-            loading="lazy"
-            className="col-span-4 row-span-2 w-full h-full object-cover rounded-2xl"
-          />
+          
+          <div className="space-y-8">
+            <div>
+              <h2 className="text-accent font-bold uppercase tracking-[0.3em] text-xs mb-4">
+                Manifesto Studio Mova
+              </h2>
+              <h3 className="font-display font-black text-4xl md:text-5xl lg:text-6xl leading-[0.9] tracking-tighter mb-8">
+                TREINAMENTO COM <br />
+                PROPÓSITO E REQUINTE.
+              </h3>
+              <div className="space-y-6 text-black/70 leading-relaxed">
+                <p>
+                  O Studio MOVA nasceu da necessidade de entregar algo além do convencional em Pau dos Ferros. Acreditamos que o ambiente influencia diretamente no seu rendimento e na sua motivação.
+                </p>
+                <p>
+                  Nossa proposta é unir a ciência do treinamento físico com uma experiência sensorial única. Aqui, cada aluno é tratado de forma individualizada, em um espaço que respira design e exclusividade.
+                </p>
+                <p className="font-bold text-black italic">
+                  "Não somos apenas um lugar para treinar; somos o lugar onde você redefine seus limites em grande estilo."
+                </p>
+              </div>
+            </div>
+            
+            <div className="pt-8 border-t border-black/10 grid grid-cols-2 gap-8">
+              <div>
+                <p className="text-3xl font-display font-black mb-1">100%</p>
+                <p className="text-[10px] font-bold uppercase tracking-widest text-black/50">Focado em Você</p>
+              </div>
+              <div>
+                <p className="text-3xl font-display font-black mb-1">VIP</p>
+                <p className="text-[10px] font-bold uppercase tracking-widest text-black/50">Atendimento</p>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>

@@ -1,98 +1,53 @@
-import { Instagram, Mail, MapPin, Phone, Clock } from "lucide-react";
+import { Instagram, MapPin, Phone } from "lucide-react";
 
 export default function Footer() {
   return (
-    <footer id="localizacao" className="bg-ink text-primary-foreground pt-20 pb-8">
+    <footer className="bg-black text-white pt-20 pb-10 border-t border-white/5">
       <div className="container">
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-12">
-          <div>
-            <p className="font-display font-black text-2xl tracking-tight">
-              STUDIO <span className="text-accent">MOVA</span>
+        <div className="grid md:grid-cols-4 gap-12 mb-20">
+          <div className="md:col-span-2 space-y-6">
+            <a href="#home" className="font-display font-black text-3xl tracking-tighter">
+              STUDIO <span className="text-accent italic">MOVA</span>
+            </a>
+            <p className="text-white/40 max-w-sm leading-relaxed">
+              Elevando o conceito de treinamento personalizado em Pau dos Ferros. 
+              Privacidade, metodologia e exclusividade.
             </p>
-            <p className="mt-4 text-primary-foreground/70 leading-relaxed text-sm">
-              Movimente sua melhor versão. Treinamento boutique, comunidade real,
-              resultado de verdade.
-            </p>
-            <div className="flex gap-3 mt-6">
-              <a
-                href="#"
-                aria-label="Instagram do Studio Mova"
-                className="w-10 h-10 rounded-full border border-primary-foreground/20 flex items-center justify-center hover:bg-accent hover:border-accent transition-colors"
-              >
-                <Instagram size={18} />
+            <div className="flex gap-4">
+              <a href="https://instagram.com/studiomovapdf" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center hover:bg-accent hover:border-accent transition-all text-white">
+                <Instagram className="w-5 h-5" />
               </a>
             </div>
           </div>
-
-          <div>
-            <h3 className="font-display font-bold text-sm uppercase tracking-[0.2em] text-accent mb-5">
-              Contato
-            </h3>
-            <ul className="space-y-3 text-sm text-primary-foreground/80">
-              <li className="flex items-center gap-3">
-                <Phone size={16} className="text-accent" /> (00) 0000-0000
+          
+          <div className="space-y-6">
+            <h4 className="font-bold uppercase tracking-widest text-xs text-accent">Contatos</h4>
+            <ul className="space-y-4 text-sm text-white/50">
+              <li className="flex items-start gap-3">
+                <MapPin className="w-4 h-4 text-accent shrink-0" />
+                <span>Rua Pedro de Souza, Pau dos Ferros - RN</span>
               </li>
               <li className="flex items-center gap-3">
-                <Mail size={16} className="text-accent" /> contato@studiomova.com.br
-              </li>
-              <li>
-                <a
-                  href="https://wa.me/0000000000"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="text-accent hover:underline"
-                >
-                  WhatsApp →
-                </a>
+                <Phone className="w-4 h-4 text-accent shrink-0" />
+                <span>(84) 99909-5222</span>
               </li>
             </ul>
           </div>
 
-          <div>
-            <h3 className="font-display font-bold text-sm uppercase tracking-[0.2em] text-accent mb-5">
-              Endereço
-            </h3>
-            <p className="text-sm text-primary-foreground/80 flex gap-3">
-              <MapPin size={16} className="text-accent shrink-0 mt-0.5" />
-              <span>
-                Rua Exemplo, 123 — Bairro<br />
-                Cidade/UF · CEP 00000-000
-              </span>
-            </p>
-            <a
-              href="https://maps.google.com"
-              target="_blank"
-              rel="noreferrer"
-              className="inline-block mt-4 text-accent text-sm hover:underline"
-            >
-              Abrir no Google Maps →
-            </a>
-          </div>
-
-          <div>
-            <h3 className="font-display font-bold text-sm uppercase tracking-[0.2em] text-accent mb-5">
-              Horários
-            </h3>
-            <ul className="space-y-2 text-sm text-primary-foreground/80">
-              <li className="flex items-center gap-3">
-                <Clock size={16} className="text-accent" />
-                <span>Seg–Sex · 06h às 22h</span>
-              </li>
-              <li className="flex items-center gap-3">
-                <Clock size={16} className="text-accent" />
-                <span>Sábado · 08h às 14h</span>
-              </li>
-              <li className="flex items-center gap-3">
-                <Clock size={16} className="text-accent" />
-                <span>Domingo · Fechado</span>
-              </li>
+          <div className="space-y-6">
+            <h4 className="font-bold uppercase tracking-widest text-xs text-accent">Funcionamento</h4>
+            <ul className="space-y-2 text-sm text-white/50">
+              <li>Seg - Sex: 05h às 22h</li>
+              <li>Sábado: 08h às 12h</li>
+              <li>Domingo: Fechado</li>
             </ul>
           </div>
         </div>
-
-        <div className="mt-16 pt-8 border-t border-primary-foreground/10 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-primary-foreground/50">
-          <p>© {new Date().getFullYear()} Studio Mova. Todos os direitos reservados.</p>
-          <p>Movimente sua melhor versão.</p>
+        
+        <div className="pt-10 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6 text-[10px] uppercase tracking-[0.2em] font-bold text-white/30">
+          <p>© {new Date().getFullYear()} Studio MOVA. Todos os direitos reservados.</p>
+          <p>CNPJ: 00.000.000/0000-00</p>
+          <a href="#" className="hover:text-accent">Desenvolvido por Studio Mova</a>
         </div>
       </div>
     </footer>

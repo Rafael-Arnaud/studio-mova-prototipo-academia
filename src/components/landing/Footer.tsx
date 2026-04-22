@@ -6,8 +6,8 @@ export default function Footer() {
       <div className="container">
         <div className="grid md:grid-cols-4 gap-12 mb-20">
           <div className="md:col-span-2 space-y-6">
-            <a href="#home" className="font-display font-black text-3xl tracking-tighter">
-              STUDIO <span className="text-accent italic">MOVA</span>
+            <a href="#home" className="inline-block">
+              <img src="/logo.png" alt="Studio MOVA" className="h-12 w-auto mb-4" />
             </a>
             <p className="text-white/40 max-w-sm leading-relaxed">
               Elevando o conceito de treinamento personalizado em Pau dos Ferros. 

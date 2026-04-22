@@ -31,9 +31,8 @@ export default function Navbar() {
       }`}
     >
       <nav className="container flex h-16 md:h-20 items-center justify-between">
-        <a href="#home" className="font-display font-black text-xl md:text-2xl tracking-tighter flex items-center gap-2">
-          <span className="bg-accent w-8 h-8 flex items-center justify-center text-accent-foreground text-sm">M</span>
-          STUDIO <span className="text-accent italic">MOVA</span>
+        <a href="#home" className="flex items-center gap-2">
+          <img src="/logo.png" alt="Studio MOVA" className="h-10 md:h-12 w-auto" />
         </a>
 
         <ul className="hidden md:flex items-center gap-8">
@@ -64,7 +63,7 @@ export default function Navbar() {
           <SheetContent side="right" className="bg-[#0f0f0f] text-white border-white/10">
             <div className="flex flex-col gap-8 mt-12">
               <span className="font-display font-black text-2xl tracking-tighter">
-                STUDIO <span className="text-accent">MOVA</span>
+                <img src="/logo.png" alt="Studio MOVA" className="h-10 w-auto" />
               </span>
               <ul className="flex flex-col gap-6">
                 {links.map((l) => (

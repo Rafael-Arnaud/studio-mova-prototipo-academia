@@ -23,7 +23,7 @@ export default function Hero() {
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent opacity-75"></span>
               <span className="relative inline-flex rounded-full h-2 w-2 bg-accent"></span>
             </span>
-            Experiência Boutique em Pau dos Ferros
+            Experiência única de treino em Pau dos Ferros
           </div>
           
           <h1 className="font-display font-black text-5xl md:text-7xl lg:text-8xl leading-[0.9] tracking-tighter text-white mb-6 animate-fade-in-up">

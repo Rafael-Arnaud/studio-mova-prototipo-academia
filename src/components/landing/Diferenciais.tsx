@@ -1,59 +1,66 @@
-import { UserCheck, Sparkles, Target } from "lucide-react";
-import { useReveal } from "@/hooks/useReveal";
+import { Shield, Target, Award } from "lucide-react";
 
 const items = [
   {
-    icon: UserCheck,
-    title: "Atendimento Personalizado",
-    desc: "Cada aluno recebe um plano sob medida, acompanhado por profissionais que conhecem seu nome, sua rotina e seus objetivos.",
-  },
-  {
-    icon: Sparkles,
+    icon: Shield,
     title: "Ambiente Exclusivo",
-    desc: "Espaço amplo, equipamentos de ponta e turmas reduzidas — para você treinar com conforto, foco e segurança.",
+    description: "Um espaço planejado para quem busca privacidade, conforto e sofisticação durante o treinamento.",
   },
   {
     icon: Target,
-    title: "Metodologia Eficiente",
-    desc: "Treinos baseados em ciência, com avaliação contínua e progressão real para resultados sustentáveis.",
+    title: "Treino Personalizado",
+    description: "Metodologia adaptada aos seus objetivos reais, com acompanhamento de perto em cada movimento.",
+  },
+  {
+    icon: Award,
+    title: "Estrutura de Elite",
+    description: "Equipamentos de última geração e profissionais altamente qualificados para sua performance.",
   },
 ];
 
 export default function Diferenciais() {
-  const ref = useReveal<HTMLDivElement>();
   return (
-    <section className="bg-background py-24 md:py-32">
-      <div className="container">
-        <div ref={ref} className="reveal max-w-2xl mb-16">
-          <p className="text-xs tracking-[0.3em] text-accent font-semibold mb-4">POR QUE MOVA</p>
-          <h2 className="font-display font-black text-4xl md:text-5xl lg:text-6xl tracking-tight text-balance">
-            Treino sério.<br />
-            <span className="italic">Experiência única.</span>
-          </h2>
+    <section id="diferenciais" className="py-24 bg-[#0f0f0f] relative overflow-hidden">
+      <div className="container relative z-10">
+        <div className="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+          <div className="max-w-2xl">
+            <h2 className="text-accent font-bold uppercase tracking-[0.3em] text-xs mb-4">
+              Por que nos escolher
+            </h2>
+            <h3 className="font-display font-black text-4xl md:text-5xl lg:text-6xl text-white leading-none tracking-tighter">
+              EXCELÊNCIA EM <br />
+              CADA DETALHE.
+            </h3>
+          </div>
+          <p className="text-white/50 max-w-xs text-sm leading-relaxed mb-2">
+            Não somos apenas uma academia. Somos um studio focado na sua melhor performance e bem-estar.
+          </p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-6 lg:gap-8">
-          {items.map((item, i) => {
-            const cardRef = useReveal<HTMLDivElement>();
-            return (
-              <div
-                key={item.title}
-                ref={cardRef}
-                className="reveal group bg-card border border-border rounded-2xl p-8 md:p-10 hover:border-accent/60 transition-all duration-300 hover:-translate-y-1"
-                style={{ transitionDelay: `${i * 80}ms` }}
-              >
-                <div className="w-14 h-14 rounded-xl bg-accent/10 text-accent flex items-center justify-center mb-6 group-hover:bg-accent group-hover:text-accent-foreground transition-colors">
-                  <item.icon size={26} />
-                </div>
-                <h3 className="font-display font-extrabold text-xl md:text-2xl mb-3">
-                  {item.title}
-                </h3>
-                <p className="text-muted-foreground leading-relaxed">{item.desc}</p>
-                <div className="mt-6 h-px w-12 bg-foreground/20 group-hover:w-24 group-hover:bg-accent transition-all duration-500" />
-              </div>
-            );
-          })}
+        <div className="grid md:grid-cols-3 gap-px bg-white/5 border border-white/5">
+          {items.map((item, i) => (
+            <div 
+              key={i} 
+              className="bg-[#0f0f0f] p-10 md:p-14 hover:bg-white/5 transition-colors group relative overflow-hidden"
+            >
+              <item.icon className="w-12 h-12 text-accent mb-8 group-hover:scale-110 transition-transform duration-500" />
+              <h4 className="font-display font-bold text-xl text-white mb-4 uppercase tracking-wider">
+                {item.title}
+              </h4>
+              <p className="text-white/40 leading-relaxed text-sm">
+                {item.description}
+              </p>
+              
+              <div className="absolute top-0 right-0 w-8 h-8 border-t border-r border-accent/20 transition-all group-hover:border-accent opacity-0 group-hover:opacity-100" />
+            </div>
+          ))}
         </div>
+      </div>
+      
+      <div className="absolute top-0 left-0 w-full h-full pointer-events-none opacity-[0.02]">
+        <div className="absolute top-0 left-1/4 w-[1px] h-full bg-white" />
+        <div className="absolute top-0 left-2/4 w-[1px] h-full bg-white" />
+        <div className="absolute top-0 left-3/4 w-[1px] h-full bg-white" />
       </div>
     </section>
   );
